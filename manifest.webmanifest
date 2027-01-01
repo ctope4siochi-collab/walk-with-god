@@ -1,9 +1,8 @@
 {
-  "name": "Walk with God \u2013 120-Day Bible Journey",
+  "name": "Walk with God \u2013 180-Day Bible Journey",
   "short_name": "Walk with God",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f3f5f1",
-  "theme_color": "#173f35",
-  "description": "A 120-day Protestant Bible reading and reflection journey."
+  "theme_color": "#173f35"
 }
